@@ -28,7 +28,7 @@ DesktopでPキーを1秒長押しすると本人用UIを開閉できます。VR�
 
 VRでは本人用の呼び出しUIとワールドの常設UIのどちらでも「抱っこ中のトンネリング」を「なし」「低」「高」から選べます。初期値は「なし」です。「低」「高」では抱っこされている間、両眼の共通の正面を中心に円形の視野を残し、周辺が徐々に暗くなります。「高」では透明な範囲が狭くなります。選択はその訪問中だけ有効です。
 
-詳しい操作は[導入方法と遊び方](https://aramaa-vr.github.io/player-carry-and-throw-pages/)をご覧ください。
+詳しい操作は[導入方法と遊び方](https://aramaa-vr.github.io/player-carry-and-throw-pages/)をご覧ください。0.1.3の既知事項と対処は[困ったとき](https://aramaa-vr.github.io/player-carry-and-throw-pages/play/#trouble)にまとめています。
 
 ## 利用規約とクレジット
 
