@@ -14,9 +14,7 @@
 - [中国語版：参考資料](https://github.com/aramaa-vr/player-carry-and-throw/blob/master/docs/licenses/VN3/20261031051655vn3license_zh.pdf)
 - [韓国語版：参考資料](https://github.com/aramaa-vr/player-carry-and-throw/blob/master/docs/licenses/VN3/20261031051655vn3license_ko.pdf)
 
-ZIP内の原本は、パッケージ直下の `Documentation~/Licenses/VN3/` フォルダーからも開けます。配布リポジトリ・BOOTH資料では、資料直下の `docs/licenses/VN3/` フォルダーにあります。
-
-4ファイルは提供された原本を編集・翻訳・再生成せず同梱しています。日本語以外の言語版は参考資料であり、日本語版が正式な利用規約です。
+配布リポジトリでは4言語の原本を、BOOTHの配布ZIPでは日本語版を `docs/licenses/VN3/` に収録しています。日本語以外の言語版は参考資料であり、日本語版が正式な利用規約です。
 
 本ファイルは案内用です。正式な利用条件は上記日本語版PDFに従います。
 
